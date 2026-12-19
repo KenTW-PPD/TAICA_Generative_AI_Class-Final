@@ -1,0 +1,4 @@
+graphiti-core==0.32.1
+openai==3.66.0
+neo4j==6.4.1
+gradio==6.33.1
